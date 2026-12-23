@@ -1,0 +1,28 @@
+class Solution {
+public:
+    bool isAnagram(string s, string t) {
+        map<char,int>freq;
+        if (s.size()!=t.size()){
+            return false;
+        }
+        else{
+             map<char,int>freq;
+            for(char ch:s){
+                freq[ch]++;
+            }
+            for(char ch:t){
+                freq[ch]--;
+            }
+            for(auto x:freq){
+                if(x.second!=0){
+                    return false;
+                    }
+            }
+            return true;
+
+
+        }
+
+        
+    }
+};
